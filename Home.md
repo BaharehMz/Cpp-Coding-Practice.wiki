@@ -47,7 +47,7 @@ https://leetcode.com/problems/shortest-unsorted-continuous-subarray/description/
 **Hard:**
 
 
-## _Hash tables_
+### _Hash tables_
 
 #### C++ Implementation notes
 Using C++ STL, we can use ordered or unordered map:
