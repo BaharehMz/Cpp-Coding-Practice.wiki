@@ -35,11 +35,11 @@ Arrays can be implemented either as fixed or dynamic sized arrays (e.g int a[10]
 List of coding problems for this topic (mostly from leetcode probably) + maybe some points on each question
 
 **Warm up:**
-Degree of an array 
-https://leetcode.com/problems/degree-of-an-array/description/ 
+
+[Degree of an array](https://leetcode.com/problems/degree-of-an-array/description/)
 
 
-https://leetcode.com/problems/shortest-unsorted-continuous-subarray/description/
+[Shortest unsorted continuous subarray](https://leetcode.com/problems/shortest-unsorted-continuous-subarray/description/) ([Our Code](https://github.com/BaharehMz/Cpp-Coding-Practice/tree/master/Arrays/shortest_unsorted_cont_subarray))
 
 
 **Medium:**
